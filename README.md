@@ -1,0 +1,1 @@
+Deploy as a Python web service on Render. Build command: pip install -r requirements.txt. Start command: python app.py. Set OPENAI_API_KEY in environment variables. Public demo has no authentication or rate limiting; restrict access before enabling paid API usage.
